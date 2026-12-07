@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heygo Partner Brief · 2026</title>
+<meta name="description" content="Heygo, AI wearables for snowboarding: product, technology, team, rider feedback and ways to partner.">
+<meta property="og:title" content="Heygo Partner Brief · 2026">
+<meta property="og:description" content="Make every run count. Two sensors on your boots, turn-by-turn feedback for every run.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--ink:#0e1211;--ink2:#171d1b;--paper:#f5f6f2;--card:#fff;--lime:#c4f53a;--lime-d:#5f7f0c;--mute:#5b6661;--line:#dfe4dc;--body:#252d29}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);color:var(--body);line-height:1.65;-webkit-font-smoothing:antialiased;font-size:15.5px}
+.num{font-family:"Space Grotesk",Inter,sans-serif;font-feature-settings:"tnum"}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--lime-d);text-decoration:none;border-bottom:1px solid rgba(95,127,12,.35)}
+a:hover{border-bottom-color:var(--lime-d)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(14,18,17,.94);backdrop-filter:blur(8px);border-bottom:1px solid #26302c}
+.nav .wrap{display:flex;align-items:center;gap:22px;height:56px;overflow-x:auto;scrollbar-width:none}
+.nav .wrap::-webkit-scrollbar{display:none}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;color:#fff;font-size:20px;letter-spacing:.02em;border:0;flex:none}
+.logo span{color:var(--lime)}
+.nav a.l{color:#b9c2bd;font-size:14px;border:0;white-space:nowrap;flex:none}
+.nav a.l:hover,.nav a.l.on{color:var(--lime)}
+
+/* hero */
+.hero{position:relative;color:#fff;background:#0e1211 url(img/hero.jpg) center 35%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,13,12,.93) 0%,rgba(10,13,12,.88) 60%,rgba(10,13,12,.6) 100%),linear-gradient(180deg,rgba(10,13,12,0) 50%,#0e1211 100%)}
+.hero{background-position:right 30%}
+.hero .wrap{position:relative;padding-top:96px;padding-bottom:44px}
+.tag{font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.16em;font-size:13px;color:var(--lime)}
+.hero h1{font-size:clamp(32px,5vw,54px);line-height:1.22;font-weight:900;margin:14px 0 14px;color:#fff}
+.hero .lead{font-size:clamp(16px,1.8vw,19px);color:#dfe6e1;max-width:760px}
+.hero .cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:10px 20px;border-radius:999px;font-weight:700;font-size:14.5px;border:0}
+.btn.p{background:var(--lime);color:#0e1211}
+.btn.g{border:1px solid #6c7772;color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#2b3330;margin-top:44px;border:1px solid #2b3330}
+.kpi{background:rgba(23,29,27,.92);padding:18px 20px}
+.kpi b{display:block;font-size:32px;line-height:1.15;color:var(--lime);font-family:"Space Grotesk",sans-serif}
+.kpi span{color:#aab4af;font-size:13.5px}
+
+/* sections */
+section{padding:72px 0 20px}
+section.dark{background:var(--ink);color:#d7ded9;padding-bottom:64px;margin-top:52px}
+.sno{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--lime-d);letter-spacing:.14em;font-size:13px}
+.dark .sno{color:var(--lime)}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.3;font-weight:900;color:var(--ink);margin:6px 0 14px}
+.dark h2,.dark h3{color:#fff}
+h3{font-size:20px;font-weight:700;color:var(--ink);margin:40px 0 12px}
+.intro{font-size:17px;color:var(--mute);max-width:820px}
+.dark .intro{color:#aab4af}
+p+p{margin-top:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 20px}
+.dark .card{background:var(--ink2);border-color:#2b3330}
+.card h4{font-size:17px;color:var(--ink);margin-bottom:6px;font-weight:700}
+.dark .card h4{color:#fff}
+.card p,.card li{font-size:14.5px}
+.card .k{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--lime-d);font-size:13px;letter-spacing:.08em}
+.dark .card .k{color:var(--lime)}
+ul.dot{list-style:none}
+ul.dot li{position:relative;padding-left:16px;margin:5px 0}
+ul.dot li:before{content:"";position:absolute;left:0;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--lime-d)}
+.dark ul.dot li:before{background:var(--lime)}
+figure{margin:22px 0}
+figure img{border-radius:12px;border:1px solid var(--line)}
+.dark figure img{border-color:#2b3330}
+figcaption{font-size:13px;color:var(--mute);margin-top:8px;text-align:center}
+.dark figcaption{color:#8d9893}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--card);border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#eef1ea;color:var(--ink);font-weight:700;font-size:13.5px}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;color:var(--ink);white-space:nowrap}
+.dark table{background:var(--ink2);border-color:#2b3330}
+.dark th{background:#1f2724;color:#fff}
+.dark td{border-color:#2b3330}
+.dark td:first-child{color:#fff}
+.tbl{overflow-x:auto;margin:16px 0}
+.pill{display:inline-block;font-size:12px;font-weight:700;padding:1px 9px;border-radius:999px;background:#e6f5bd;color:#3d530a;white-space:nowrap}
+.pill.b{background:#e3ecf7;color:#23466f}
+.pill.c{background:#efe9f7;color:#4d2f73}
+
+/* timeline */
+.tl{position:relative;margin:18px 0 0 6px;border-left:2px solid var(--line);padding-left:22px}
+.tl div{position:relative;margin-bottom:14px}
+.tl div:before{content:"";position:absolute;left:-29px;top:.55em;width:12px;height:12px;border-radius:50%;background:var(--lime);border:2px solid var(--ink)}
+.tl b{font-family:"Space Grotesk",sans-serif;color:var(--ink);margin-right:10px}
+
+/* gallery */
+.phones{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:20px}
+.phones figure{margin:0}
+.phones img{border-radius:18px;border:1px solid #2b3330;background:#fff}
+.posters{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:20px}
+.posters img{border-radius:10px}
+
+/* quotes */
+.quotes{columns:3;column-gap:18px;margin-top:20px}
+.q{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:18px}
+.q p{font-size:15.5px;color:var(--ink);line-height:1.75}
+.q span{display:block;margin-top:10px;font-size:13px;color:var(--mute)}
+.q.hl{background:var(--ink);border-color:var(--ink)}
+.q.hl p{color:#fff;font-size:18px;font-weight:700}
+.q.hl span{color:var(--lime)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 14px;position:relative}
+.step b{display:block;font-family:"Space Grotesk",sans-serif;font-size:13px;color:var(--lime-d)}
+.step h4{font-size:15.5px;color:var(--ink);margin:4px 0 4px}
+.step p{font-size:13.5px;color:var(--mute);line-height:1.65}
+
+.dark .step{background:var(--ink2);border-color:#2b3330}.dark .step h4{color:#fff}.dark .step b{color:var(--lime)}.dark .step p{color:#aab4af}
+.pain-hero{display:grid;grid-template-columns:1.25fr 1fr;gap:0;margin-top:22px;border-radius:16px;overflow:hidden;background:var(--ink);color:#d7ded9}
+.ph-l{padding:30px 30px 28px}
+.ph-l .k{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--lime);font-size:13px;letter-spacing:.1em}
+.ph-l h4{font-size:clamp(26px,3.2vw,34px);line-height:1.3;color:#fff;font-weight:900;margin:8px 0 12px}
+.ph-l p{font-size:15.5px}
+.ph-r{background:#171d1b;padding:22px 26px;display:flex;flex-direction:column;justify-content:center;gap:16px;border-left:1px solid #2b3330}
+.ph-r b{display:block;color:var(--lime);font-size:22px;line-height:1.3}
+.ph-r span{font-size:13.5px;color:#aab4af}
+.pains{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.pain{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px 18px;position:relative}
+.pain .pn{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:30px;color:#cfe88a;line-height:1}
+.pain h4{font-size:18px;color:var(--ink);margin:8px 0 8px;font-weight:700}
+.pain li{font-size:14.5px;margin:7px 0}
+.pain li b{color:var(--ink)}
+.answer{margin-top:18px;border:1px solid #cfe88a;background:#f4fbe3;border-radius:14px;padding:20px 24px}
+.answer .k{font-family:"Space Grotesk",sans-serif;font-weight:700;color:var(--lime-d);font-size:13px;letter-spacing:.1em}
+.ans-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:10px}
+.ans-grid b{display:block;font-size:17px;color:var(--ink)}
+.ans-grid span{font-size:14px}
+.shots{columns:2;column-gap:16px;margin-top:14px}
+.shots figure{break-inside:avoid;margin:0 0 16px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px}
+.shots figure img{border:0;border-radius:6px}
+.shots figure.wide{column-span:all}
+.shots figcaption{text-align:left;color:var(--ink);font-size:13.5px;padding:4px 4px 2px}
+.ov{position:fixed;inset:0;z-index:100;background:rgba(8,10,10,.72);display:none;align-items:center;justify-content:center}
+.ov.on{display:flex}
+.ov .box{background:#fff;border-radius:14px;width:min(1100px,96vw);height:min(860px,92vh);display:flex;flex-direction:column;overflow:hidden}
+.ov .bar{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.ov .bar .t{flex:1;font-weight:700;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ov .bar button,.cp button{font:inherit;font-size:13.5px;font-weight:700;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;color:var(--ink)}
+.ov .bar button.x{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ov iframe{flex:1;border:0;width:100%}
+.cp{position:fixed;inset:0;z-index:101;background:rgba(8,10,10,.72);display:none;align-items:center;justify-content:center}
+.cp.on{display:flex}
+.cp .box{background:#fff;border-radius:14px;width:min(520px,92vw);padding:24px}
+.cp h4{font-size:18px;color:var(--ink);margin-bottom:6px}
+.cp p{font-size:14px;color:var(--mute)}
+.cp .u{margin:14px 0;padding:10px 12px;background:#eef1ea;border-radius:8px;font-size:14px;word-break:break-all;color:var(--ink)}
+.cp .row{display:flex;gap:10px;justify-content:flex-end}
+.cp button.p{background:var(--lime);border-color:var(--lime)}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}
+.links a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:var(--ink)}
+.links a:hover{border-color:var(--lime-d)}
+.links a b{display:block;font-size:16px}
+.links a span{font-size:13.5px;color:var(--mute)}
+.links a i{font-style:normal;color:var(--lime-d);font-size:13px;font-weight:700}
+.media a{display:block}
+footer{background:var(--ink);color:#8d9893;padding:44px 0 56px;margin-top:72px;font-size:13.5px}
+footer b{color:#fff}
+footer a{color:var(--lime);border-bottom-color:rgba(196,245,58,.4)}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+.dark .note{color:#8d9893}
+
+@media (max-width:860px){
+  body{font-size:15px}
+  .wrap{padding:0 18px}
+  .kpis{grid-template-columns:1fr 1fr}
+  .grid2,.grid3{grid-template-columns:1fr}
+  .grid4{grid-template-columns:1fr 1fr}
+  .phones{grid-template-columns:1fr 1fr;gap:12px}
+  .posters{grid-template-columns:repeat(3,1fr)}
+  .quotes{columns:1}
+  .shots{columns:1}
+  .steps{grid-template-columns:1fr 1fr}
+  .links{grid-template-columns:1fr}
+  .pain-hero,.pains{grid-template-columns:1fr}
+  .ph-r{border-left:0;border-top:1px solid #2b3330}
+  .ans-grid{grid-template-columns:1fr 1fr}
+  .ph-l{padding:24px 20px}
+  section{padding-top:56px}
+  .hero .wrap{padding-top:64px}
+  td:first-child{white-space:normal;min-width:84px}
+}
+
+/* en additions */
+.hw{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:24px}
+.hw figure{margin:0;background:#fff;border-radius:12px;overflow:hidden}
+.hw figure img{border:0;border-radius:0;aspect-ratio:1/1;object-fit:cover;width:100%}
+.hw figcaption{background:var(--ink2);margin:0;padding:8px;color:#aab4af}
+.rail{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:22px}
+.rail div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 12px}
+.rail b{display:block;font-family:"Space Grotesk",sans-serif;font-size:12px;letter-spacing:.1em;color:var(--lime-d)}
+.rail h4{font-size:15px;color:var(--ink);margin:4px 0 2px;line-height:1.3}
+.rail p{font-size:13px;color:var(--mute);line-height:1.5}
+.rail div.last{background:var(--ink);border-color:var(--ink)}.rail div.last h4{color:#fff}.rail div.last b{color:var(--lime)}.rail div.last p{color:#aab4af}
+.cn{font-size:12px;color:var(--mute);font-weight:500}
+.q span.cn{display:inline;margin:0;font-size:12px}
+.q.hl span.cn{color:#aab4af}
+td:first-child{white-space:normal;min-width:150px}
+@media (max-width:860px){.hw{grid-template-columns:1fr 1fr}.rail{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="wrap">
+  <a class="logo" href="#top">Hey<span>go</span></a>
+  <a class="l" href="#about">About</a>
+  <a class="l" href="#hardware">Hardware</a>
+  <a class="l" href="#app">App</a>
+  <a class="l" href="#tech">Technology</a>
+  <a class="l" href="#team">Team</a>
+  <a class="l" href="#voice">Rider Feedback</a>
+  <a class="l" href="#club">Club Partnership</a>
+  <a class="l" href="#eco">Channels</a>
+  <a class="l" href="#media">Media &amp; Resources</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="tag">HEYGO · PARTNER BRIEF · 2026</div>
+  <h1 style="font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-.01em">Make every<br>run count.</h1>
+  <p class="lead">Heygo is an AI wearable for snowboarding. Two sensors clip onto your boots. Our own algorithms and an AI riding buddy break your day down turn by turn, and tell you <b style="color:#fff">what went well on this run and what to work on next</b>.</p>
+  <div class="kpis">
+    <div class="kpi"><b class="num">2M+</b><span>riding data collected</span></div>
+    <div class="kpi"><b class="num">100+</b><span>data dimensions, analyzed turn by turn</span></div>
+    <div class="kpi"><b class="num">38+</b><span>countries and regions served</span></div>
+    <div class="kpi"><b class="num">70+</b><span>instructors and riders behind it</span></div>
+  </div>
+</div></header>
+
+<!-- 1 ABOUT -->
+<section id="about"><div class="wrap">
+  <div class="sno">01 · ABOUT</div>
+  <h2>About Heygo</h2>
+  <p class="intro">Heygo builds AI coaching systems for winter sports, starting with snowboarding. We combine high-precision motion sensors with our own AI analysis engine. Heygo tracks edge angle, pressure and rhythm in real time, gives voice feedback while you ride, and after each run gives a turn-by-turn review and drills to practice.</p>
+  <p class="intro" style="margin-top:12px">We don't make a device that only logs numbers, and we don't replace human instructors. Heygo is an <b style="color:var(--ink)">AI riding buddy, a Progress Partner</b>: outside of lessons, every time you ride on your own, it helps you see what you're really doing, find what's holding you back, and keep improving. For instructors and clubs, it extends the lesson: what riders learn in class keeps being tracked after class.</p>
+
+  <div class="grid2" style="margin-top:28px">
+    <div class="tbl" style="margin:0"><table>
+      <tr><td>Brand</td><td>Heygo (heygo.ai)</td></tr>
+      <tr><td>Company</td><td>Heygo, Inc. (USA), with its operating company in Shenzhen, China</td></tr>
+      <tr><td>Founded</td><td>2025; angel round closed</td></tr>
+      <tr><td>Offices</td><td>HQ in Shenzhen; teams in Hong Kong, the US and New Zealand</td></tr>
+      <tr><td>Category</td><td>AI wearables for skiing and snowboarding (hardware + app + Pro subscription)</td></tr>
+      <tr><td>First product</td><td>Heygo S1: two snowboard boot sensors + the Heygo app. On sale worldwide since October 2026</td></tr>
+    </table></div>
+    <div class="card">
+      <div class="k">MISSION</div>
+      <h4>Our mission</h4>
+      <p>Through new hardware, software and services, help people master their sport, enjoy it more fully, connect more deeply with its spirit, and keep exploring what's possible.</p>
+      <div class="k" style="margin-top:16px">VISION</div>
+      <h4>Our vision</h4>
+      <p>To become a leading sports intelligence company and build the smart, body-level gateway to personal fitness and health, making sport better for everyone.</p>
+      <p style="color:var(--mute);font-size:13.5px;margin-top:6px">To make skiing better than we found it.</p>
+    </div>
+  </div>
+
+  <h3>Milestones</h3>
+  <div class="tl">
+    <div><b>H2 2025</b>From prototype hardware to EVT units; first on-snow tests in November. Algorithm platform started, 40+ core metrics working</div>
+    <div><b>Jul 2026</b>First engineering units tested on snow in New Zealand; brand film shot there</div>
+    <div><b>Aug 2026</b>Heygo App 1.0 released; pilot production run</div>
+    <div><b>Sep 2026</b>Global pre-orders open on heygo.ai; three invention patent applications accepted; mass production starts; crowdfunding launch on JD.com in China</div>
+    <div><b>Oct 2026</b>International and China editions of the app go live; overseas shipping begins; retail launch across all channels in China on Oct 20; launched on the main stage of WTCC 2026</div>
+    <div><b>Nov 2026</b>Northern Hemisphere season opens; ski (two-plank) reference data collection with international examiners at Chongli, China</div>
+  </div>
+
+  <h3 style="margin-top:56px">The problem: lessons are expensive, learning alone is risky, progress has no direction</h3>
+  <p class="intro">More people are riding every year, but the way riders learn and practice technique hasn't changed: expensive, subjective, no feedback and no record.</p>
+
+  <div class="pain-hero">
+    <div class="ph-l">
+      <div class="k">THE CORE PROBLEM</div>
+      <h4>Am I riding well? You can only guess.</h4>
+      <p>Riding technique can't be measured. After a run, all you have is a feeling, or one comment from someone else. When you practice alone, you don't know what you did right or wrong. The same mistake gets repeated run after run until it becomes muscle memory.</p>
+    </div>
+    <div class="ph-r">
+      <div><b>Expensive</b><span>Private lessons are one of the biggest costs of the sport. In China, a typical instructor charges ¥500–2,000 (about US$70–280) per hour; a 4-day private course can cost more than ¥10,000</span></div>
+      <div><b>No common standard</b><span>For the same problem, two instructors can give opposite advice</span></div>
+      <div><b>Late feedback</b><span>By the time you review the video, you've already repeated the move many times</span></div>
+    </div>
+  </div>
+
+  <div class="pains">
+    <div class="pain">
+      <div class="pn num">01</div>
+      <h4>Traditional lessons are expensive, slow and subjective</h4>
+      <ul class="dot">
+        <li><b>High cost</b>: add lift tickets and gear to lesson fees, and most riders can't afford regular, structured coaching. Many tell us that an expensive instructor helped them less than free short videos online.</li>
+        <li><b>Judged by experience</b>: teaching lacks measurable standards. For carving, one instructor says "lead with your hips", another says "shift your weight across". Riders don't know who to follow, and a weak instructor can leave them with habits that are hard to fix, like twisting the board with the upper body.</li>
+        <li><b>Uneven quality</b>: qualifications and skill vary widely. Most teaching stays at the basics, with little ability to pinpoint technical problems, so neither quality nor safety is guaranteed.</li>
+      </ul>
+    </div>
+    <div class="pain">
+      <div class="pn num">02</div>
+      <h4>No tool for real-time measurement and precise guidance</h4>
+      <ul class="dot">
+        <li><b>Blind spots</b>: snowboarding is fast and always changing. Small errors like a shifted stance or too little edge angle are hard to spot by feel, by eye, or even on video. Riders often feel great while their technique falls apart.</li>
+        <li><b>Progress is invisible</b>: whether you got better is a gut feeling. Nothing tracks it over time.</li>
+        <li><b>Data that misses technique</b>: sports watches and ski-tracking apps record speed, distance and route. They can't see turn quality, edge angle or how pressure is shared between your feet.</li>
+      </ul>
+    </div>
+    <div class="pain">
+      <div class="pn num">03</div>
+      <h4>A steep learning curve and a lot of frustration</h4>
+      <ul class="dot">
+        <li><b>Hard to self-teach</b>: snowboarding demands balance and coordination. Mistakes mean frequent falls and injuries, and confidence drops.</li>
+        <li><b>Feedback comes too late</b>: watching video after a full run means you can't correct on the very next run, so practice is slow.</li>
+        <li><b>Nothing personal</b>: generic lessons and videos don't fit each rider's level and style.</li>
+      </ul>
+    </div>
+    <div class="pain">
+      <div class="pn num">04</div>
+      <h4>After the lesson, no one rides with you</h4>
+      <ul class="dot">
+        <li><b>A gap after class</b>: most people only book lessons as beginners or when they hit a wall. The rest of the time they practice from memory. Mistakes go unnoticed, pile up, and become expensive to fix once they're muscle memory.</li>
+        <li><b>Learned, then forgotten</b>: progress often stalls after a course ends. Repeating the wrong moves hurts confidence and slowly kills the fun.</li>
+        <li><b>No continuous record</b>: change resorts or instructors and your history is gone. Long-term bad habits also raise the risk of injury.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="answer">
+    <div class="k">HEYGO'S ANSWER</div>
+    <div class="ans-grid">
+      <div><b>Measured</b><span>Sensors on both feet measure edge angle, pressure, edge-change timing and turn shape: 100+ data dimensions, and Heygo IQ gives a technique score you can compare</span></div>
+      <div><b>Real time</b><span>Voice cues in your earbuds while you ride; your run report is ready on the chairlift, so you can fix it on the next run</span></div>
+      <div><b>Personal</b><span>Based on your terrain and your issues, one thing to work on at a time, with a drill</span></div>
+      <div><b>Always with you</b><span>Every run goes into your rider profile. You get feedback when practicing alone, and it works alongside your instructor</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 2 HARDWARE -->
+<section id="hardware" class="dark"><div class="wrap">
+  <div class="sno">02 · HARDWARE</div>
+  <h2>Hardware: Heygo S1</h2>
+  <p class="intro">Two sensors, a charging dock and two boot clips. They clip onto the outside of your snowboard boots in seconds, no tools needed.</p>
+  <div class="hw">
+    <figure><img src="img/hw-pair.webp" alt="Heygo S1 sensors, left and right" loading="lazy"><figcaption>Left and right sensors</figcaption></figure>
+    <figure><img src="img/hw-side.webp" alt="Built-in clip" loading="lazy"><figcaption>The built-in clip</figcaption></figure>
+    <figure><img src="img/hw-dock.webp" alt="Charging dock" loading="lazy"><figcaption>Charging dock</figcaption></figure>
+    <figure><img src="img/hw-onboot.webp" alt="Heygo on a snowboard boot" loading="lazy" style="background:#fff"><figcaption>On the outside of the boot</figcaption></figure>
+  </div>
+  <figure><img src="img/hw-clip-life.webp" alt="Clip on and start riding" loading="lazy" style="max-height:560px;width:auto;margin:0 auto"><figcaption>Clips on in seconds; you won't feel it while riding</figcaption></figure>
+  <div class="card" style="margin-top:22px">
+    <div class="k">WHY TWO · WHY ON THE FEET</div>
+    <h4>Why two sensors, and why on your feet</h4>
+    <p>In snowboarding, the key information is in the difference between your two feet. Edge angle, toeside/heelside symmetry, kicking the tail out and edge-change timing all need both feet. The closer the sensors are to the board, the more accurately they measure what the board is really doing. A watch or phone GPS can't do this.</p>
+  </div>
+
+  <h3>Key specs</h3>
+  <div class="tbl"><table>
+    <tr><td>Sensors</td><td>6-axis IMU (±16 g, ±4000 dps) + magnetometer + barometer</td></tr>
+    <tr><td>Chip &amp; connectivity</td><td>Nordic nRF54L15, Bluetooth Low Energy; each sensor connects directly to the phone with encrypted pairing</td></tr>
+    <tr><td>Size &amp; weight</td><td>Body approx. 90 × 25 × 15 mm; approx. 43 g including clip</td></tr>
+    <tr><td>Battery</td><td>About 5 days per charge; with the charging dock, enough for a full month of riding</td></tr>
+    <tr><td>Durability</td><td>IP67 water resistance, passed third-party IPX8 testing; passed −40 to 45 °C environmental stress tests; passed 1.2 m drop tests on all 6 faces and 12 corners; signed off on a 48-item reliability matrix</td></tr>
+    <tr><td>Data safety</td><td>If the connection drops, data is stored on the sensor and uploads automatically after reconnecting. Works without mobile signal</td></tr>
+    <tr><td>OTA</td><td>Over-the-air firmware updates</td></tr>
+    <tr><td>Certifications</td><td>FCC / ISED / CE RED / RoHS / REACH / WEEE / UKCA / SRRC / TELEC / UN38.3 and more; CCC for China</td></tr>
+  </table></div>
+
+  <h3>Hardware roadmap</h3>
+  <div class="tbl"><table>
+    <tr><th>Product</th><th>Status</th><th>What it is</th></tr>
+    <tr><td>S1 snowboard sensors</td><td><span class="pill">On sale</span></td><td>Two sensors + charging dock, clipped to the outside of the boots</td></tr>
+    <tr><td>S1 ski mode</td><td><span class="pill b">In development</span></td><td>The same S1 on ski boots. Standards built with international examiners; ski mode planned in the app in early 2027</td></tr>
+    <tr><td>S1.5 wearable motion capture</td><td><span class="pill c">Planned</span></td><td>4 nodes (both feet, pelvis, chest) to see full-body posture</td></tr>
+    <tr><td>S2 strap version</td><td><span class="pill c">Planned</span></td><td>Low-cost multi-node set for both snowboarding and skiing, compatible with VR full-body tracking</td></tr>
+    <tr><td>Ecosystem</td><td><span class="pill c">Early research</span></td><td>Connect third-party heart-rate wearables, AI glasses and follow-cam drones</td></tr>
+  </table></div>
+</div></section>
+
+<!-- 3 APP -->
+<section id="app"><div class="wrap">
+  <div class="sno">03 · SOFTWARE &amp; APP</div>
+  <h2>Software: the Heygo app</h2>
+  <p class="intro">A complete AI training loop: it notices, understands, responds and remembers. Available on iOS and Android, in English, Chinese and Japanese.</p>
+
+  <div class="grid4" style="margin-top:22px">
+    <div class="card"><div class="k">01 · NOTICES</div><h4>Sees what you can't feel</h4><p>Captures 100+ data dimensions, from edge angle, pressure and rhythm to turn shape, and turns every run into data.</p></div>
+    <div class="card"><div class="k">02 · UNDERSTANDS</div><h4>Knows what it means</h4><p>Built on international snowboard teaching systems and real riding data, it tells whether the problem is timing, pressure, flow or symmetry.</p></div>
+    <div class="card"><div class="k">03 · RESPONDS</div><h4>Tells you in plain words</h4><p>Real-time voice in your Bluetooth earbuds while you ride; a report after each run; and you can ask follow-up questions in chat.</p></div>
+    <div class="card"><div class="k">04 · REMEMBERS</div><h4>Gets to know you</h4><p>Every run goes into your rider profile. The more you ride, the better it knows your level and habits.</p></div>
+  </div>
+
+  <h3>Core features</h3>
+  <div class="tbl"><table>
+    <tr><th>Feature</th><th>What riders get</th><th></th></tr>
+    <tr><td>Real-time voice</td><td>When you stop or ride the lift, your earbuds tell you the one thing to fix from that section; a check-in after a fall. Choose Detailed / Brief / Silent. English, Chinese and Japanese</td><td></td></tr>
+    <tr><td>Run report</td><td>Runs split automatically when you ride the lift up; the report is ready in about 1.5 minutes. Speed, distance, vertical, turn count, and the key segments that really shaped the run</td><td></td></tr>
+    <tr><td>Turn-by-turn analysis</td><td>Edge angle, pressure, edge-change timing and turn shape for every turn. Issues are counted by toeside / heelside so riders find their weak side</td><td></td></tr>
+    <tr><td>Full turn shape</td><td>Draws the real path of every turn on the run, marking edge changes and peak edge angle. Good and bad turns are obvious at a glance</td><td></td></tr>
+    <tr><td>Heygo IQ</td><td>A technique score out of 200, scored separately for carved and skidded riding, across four dimensions: timing, pressure, flow and symmetry</td><td></td></tr>
+    <tr><td>Move recognition</td><td>Recognizes riding styles and moves: skidded short, medium and long turns, carving, S-turns, C-turns, J-turns, falls and more, with new types being added</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Highlights</td><td>Automatically finds your fastest, smoothest and deepest-edge moments of the day, ready to share</td><td></td></tr>
+    <tr><td>Day report &amp; training tips</td><td>Uses the whole day and your history to find problems that keep coming back, then gives one thing to work on, with a drill and a teaching video</td><td></td></tr>
+    <tr><td>Training goals</td><td>Picks the one move most worth practicing from your recent riding, one at a time. Key points before you ride, a voice check-in when you stop, training feedback after every run. "My training" shows each run, your progress curve and milestones; hit the target on 3 runs and the move is done</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Metric explainers</td><td>All 15 advanced metrics come with an explanation, an animated diagram and a target value, with high and low scores side by side. The radar chart compares "Current / Next level" so you see the gap</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Teaching videos</td><td>Ask how to do a move in chat and a demo video appears right there, with suggested follow-up questions below</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Ask Heygo (AI chat)</td><td>Ask follow-ups with the context of this run and this turn: "Why is my left side still weak?" "What should I practice next run?"</td><td></td></tr>
+    <tr><td>Course library</td><td>100+ snowboard training lessons: stance, balance, pressure, edge changes, carving, C-turns, S-turns, and more</td><td></td></tr>
+  </table></div>
+</div></section>
+
+<section class="dark" style="margin-top:40px"><div class="wrap">
+  <div class="sno">APP SCREENS</div>
+  <h2>Real app screens</h2>
+  <p class="intro">In the order riders use them: Home → Run report → Segment → Turn shape → Heygo IQ → Day report → Voice on the run → Training goal → Training feedback → My training. Want to tap through it yourself? Open the <a href="https://heygoedge.github.io/r674670495e/?lang=en" target="_blank" style="color:var(--lime)">interactive app demo</a> (production UI with demo data, works on phone and desktop).</p>
+  <div class="phones">
+    <figure><img src="img/r-home.webp" loading="lazy" alt="Home"><figcaption>Home: today's IQ and your ride history</figcaption></figure>
+    <figure><img src="img/r-run.webp" loading="lazy" alt="Run report"><figcaption>Run report: what you nailed + what to try next</figcaption></figure>
+    <figure><img src="img/r-seg3.webp" loading="lazy" alt="Segment"><figcaption>Segment: slope, rhythm, radius and best turn shape</figcaption></figure>
+    <figure><img src="img/r-track1.webp" loading="lazy" alt="Turn shape"><figcaption>Full turn shape: edge changes and peak edge angle</figcaption></figure>
+    <figure><img src="img/r-iq.webp" loading="lazy" alt="Heygo IQ"><figcaption>Heygo IQ: where you stand, across four dimensions</figcaption></figure>
+    <figure><img src="img/r-day3.webp" loading="lazy" alt="Day report"><figcaption>Day report: today's story and IQ distribution</figcaption></figure>
+    <figure><img src="img/r-chatride.webp" loading="lazy" alt="Voice on the run"><figcaption>On the run: voice cues, milestones and chat</figcaption></figure>
+    <figure><img src="img/r-voice.webp" loading="lazy" alt="Coach Mode"><figcaption>Choose how much it talks: Detailed / Brief / Silent</figcaption></figure>
+    <figure><img src="img/r-train-rec.webp" loading="lazy" alt="Training goal"><figcaption>Training goal: the one move to work on</figcaption></figure>
+    <figure><img src="img/r-train-feedback.webp" loading="lazy" alt="Training feedback"><figcaption>Training feedback: how each run went</figcaption></figure>
+    <figure><img src="img/r-train-record.webp" loading="lazy" alt="My training"><figcaption>My training: every run and your progress curve</figcaption></figure>
+    <figure><img src="img/r-metric-explain.webp" loading="lazy" alt="Metric explainer"><figcaption>Metric explainers: what high and low scores look like</figcaption></figure>
+    <figure><img src="img/r-m-pressure.webp" loading="lazy" alt="Advanced metrics"><figcaption>Advanced metrics per segment</figcaption></figure>
+    <figure><img src="img/r-insight.webp" loading="lazy" alt="Heygo Insight"><figcaption>Heygo Insight: data, root cause and drills</figcaption></figure>
+    <figure><img src="img/r-drill.webp" loading="lazy" alt="Drill video"><figcaption>A video drill for the next run</figcaption></figure>
+    <figure><img src="img/r-chatteach.webp" loading="lazy" alt="Ask Heygo"><figcaption>Ask Heygo: follow-up questions with run context</figcaption></figure>
+  </div>
+
+  <h3>Getting started</h3>
+  <div class="grid3">
+    <div class="card"><h4>Scan and go</h4><p>Scan the QR code on the box and you get the right app for your region and phone. Each box code matches one serial number.</p></div>
+    <div class="card"><h4>Wear it any way</h4><p>Heygo detects which foot each sensor is on, and inside or outside of the boot, with no setup. Calibration happens automatically in the first few turns.</p></div>
+    <div class="card"><h4>International &amp; China editions</h4><p>Accounts, data and servers are fully separate between the two regions to meet local rules. This brief describes the International edition unless noted.</p></div>
+  </div>
+
+  <h3>Pricing &amp; membership (International)</h3>
+  <div class="tbl"><table>
+    <tr><td>S1 hardware</td><td>US$289</td></tr>
+    <tr><td>Pro subscription</td><td>US$59.99 / month or US$139.99 / year</td></tr>
+    <tr><td>New users</td><td>6 months of Pro free when you pair a device; the free plan includes a daily allowance</td></tr>
+  </table></div>
+  <p class="note">One price across all channels. Real-time voice, AI reports, AI chat, training plans and other continuously updated features are part of Pro.</p>
+</div></section>
+
+<!-- 4 TECH -->
+<section id="tech"><div class="wrap">
+  <div class="sno">04 · TECHNOLOGY</div>
+  <h2>Algorithms &amp; core technology</h2>
+  <p class="intro">At Heygo's core is a motion-sensing and teaching algorithm stack we built end to end: from raw signals on the feet to calibration, turn detection, metrics, scoring, issue detection and turn-shape display, all the way to how the AI explains it. The core motion analysis does not depend on third-party foundation models.</p>
+
+  <div class="rail">
+    <div><b>01 · SENSOR</b><h4>Sensor readings</h4><p>Raw numbers, 100 times a second</p></div>
+    <div><b>02 · ANGLES</b><h4>Three angles</h4><p>Edge · pitch · heading</p></div>
+    <div><b>03 · RUNS</b><h4>Run by run</h4><p>Picked out of the whole day</p></div>
+    <div><b>04 · TURNS</b><h4>Turn by turn</h4><p>Split where the nose turns back</p></div>
+    <div><b>05 · STYLE</b><h4>Riding style</h4><p>Carving / skidding</p></div>
+    <div><b>06 · METRICS</b><h4>15 metrics</h4><p>Four dimensions</p></div>
+    <div class="last"><b>07 · HEYGO IQ</b><h4>Heygo IQ</h4><p>and what to practice next</p></div>
+  </div>
+  <p class="note">From sensor readings to Heygo IQ in seven steps.</p>
+
+  <h3>From a string of numbers to "what to practice next run"</h3>
+  <div class="grid3">
+    <div class="card"><div class="k">STEP 1</div><h4>Mount detection &amp; calibration</h4><p>Detects left/right foot and inside/outside mounting. After a few turns it works out how each sensor sits relative to the board, and re-settles within seconds if a sensor moves.</p></div>
+    <div class="card"><div class="k">STEP 2</div><h4>Runs, segments, turns</h4><p>The barometer detects lift rides to split runs. Every turn is cut out and split into entry, middle and exit, and tagged toeside or heelside.</p></div>
+    <div class="card"><div class="k">STEP 3</div><h4>Turn-level metrics</h4><p>Edge angle, edge-change timing, pressure, turn roundness and finish, turn rate, toeside/heelside similarity and more: 100+ data dimensions.</p></div>
+    <div class="card"><div class="k">STEP 4</div><h4>Terrain style &amp; Heygo IQ</h4><p>Recognizes 5 riding styles (skidded short turns, skidded medium turns, sliding on edge, rolling edges, carving) and scores each with its own scale. The score rises consistently with skill.</p></div>
+    <div class="card"><div class="k">STEP 5</div><h4>Issue detection</h4><p>Common issues such as kicking the tail out, a missing top half of the turn, hesitant edge changes and unstable edging, counted by toeside and heelside. One thing to work on per run.</p></div>
+    <div class="card"><div class="k">STEP 6</div><h4>AI explanation</h4><p>Turns the results into one sentence, one report or one conversation that riders understand and can use.</p></div>
+  </div>
+
+  <h3>Core capabilities</h3>
+  <div class="tbl"><table>
+    <tr><th>Capability</th><th>What it does</th><th>Status</th></tr>
+    <tr><td>Activity detection</td><td>Separates riding, walking, lift rides and standing still, and finds the real riding</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Model-based calibration</td><td>Works out each sensor's orientation on the board. Upgraded from rule-based to model-based calibration with much better accuracy</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Mount detection</td><td>Detects inside/outside mounting and left/right foot automatically; validated on over a thousand real sessions</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Speed model</td><td>Estimates speed from the foot sensors alone, trained on high-precision RTK positioning</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Flex &amp; slope</td><td>Corrects for flex between boot and board to get edge angle right; estimates slope with or without GPS, so it works at indoor slopes too</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Style recognition &amp; Heygo IQ</td><td>13 metrics grouped into timing, pressure, flow and symmetry, scored by riding style; covers beginners to instructors</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Highlights</td><td>Finds the fastest, smoothest and deepest-edge moments automatically</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Fall &amp; loose-sensor detection</td><td>Checks in after a fall; detects a loose or slipping sensor and switches to good data from the other foot</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>On-device real-time SDK</td><td>Splits runs, scores IQ, detects issues and triggers voice cues right on the phone, even offline</td><td><span class="pill">Live</span></td></tr>
+    <tr><td>Full ski pipeline</td><td>Separate calibration for each ski, turn-level metrics, skill stage detection (from snowplough to carving), ski IQ</td><td><span class="pill b">In development</span></td></tr>
+    <tr><td>IMU foundation model</td><td>Self-supervised pretraining on large-scale riding data; exploring cross-modal alignment between IMU and video</td><td><span class="pill b">In development</span></td></tr>
+  </table></div>
+
+  <div class="grid2" style="margin-top:28px">
+    <div class="card">
+      <div class="k">EDGE + CLOUD</div><h4>On the phone + in the cloud: fast and accurate</h4>
+      <ul class="dot">
+        <li>On the phone: speed, flex and other models run on device, so IQ is ready as soon as a segment ends. Real-time issue detection and fall detection need no network.</li>
+        <li>In the cloud: streaming, incremental processing starts automatically as you ride the lift up. The report is ready in about 1.5 minutes, so you see feedback on your last run while still on the chair.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="k">AI PARTNER</div><h4>An AI riding buddy that talks like a person</h4>
+      <ul class="dot">
+        <li>Knowledge: our own snowboarding knowledge graph, queried by issue, instead of letting a language model improvise.</li>
+        <li>Language: writing rules and a banned-word list for teaching copy. No jargon dumps.</li>
+        <li>Evaluation: scoring rubrics for 62 scenarios, graded item by item by instructors. Nothing ships unless it has zero red-line violations.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Data &amp; labeling flywheel</h3>
+  <div class="grid4">
+    <div class="card"><h4 class="num">2M+</h4><p>riding data collected, from indoor slopes and outdoor resorts in New Zealand, Japan, China and more.</p></div>
+    <div class="card"><h4>Ground truth</h4><p>High-precision RTK positioning and board-mounted IMU reference data, used to validate calibration and speed.</p></div>
+    <div class="card"><h4>Turn-by-turn video labels</h4><p>Video and sensor data are aligned turn by turn, and instructors label each turn on our labeling platform. These labels are the benchmark for our algorithms.</p></div>
+    <div class="card"><h4>Built with pros</h4><p>Ski reference data built with international examiners (examiner demos + video + examiner scores), used to calibrate ski IQ.</p></div>
+  </div>
+
+  <h3>Patents &amp; IP</h3>
+  <div class="tbl"><table>
+    <tr><th>Title</th><th>Status</th><th>What it protects</th></tr>
+    <tr><td>Mount-position-adaptive dual-foot inertial method and system for recognizing skiing states</td><td>Filed in China, accepted Sep 2026; substantive examination requested</td><td>Wear it any way: mounting position and riding state are detected automatically</td></tr>
+    <tr><td>Online calibration of foot and board/ski coordinate frames for both snowboarding and skiing</td><td>Filed in China, accepted Sep 2026; substantive examination requested</td><td>Calibrates foot-to-board orientation while riding and recovers on its own if the sensor shifts; works for snowboards and skis</td></tr>
+    <tr><td>IMU-based method and system for detecting and quantifying turns</td><td>Filed in China, accepted Sep 2026; substantive examination requested</td><td>Turn detection and measurement, the foundation of turn-level metrics, Heygo IQ and issue detection</td></tr>
+    <tr><td>Generating and displaying the full turn shape of a run</td><td>Final draft done; filing in progress</td><td>Links the turns of a run into one continuous, true-to-shape path, marking edge changes and peak edge angle</td></tr>
+    <tr><td>Hardware structure and design patents</td><td>Granted</td><td>Hardware design and how the sensor attaches to the boot</td></tr>
+  </table></div>
+
+  <h3>Why Heygo</h3>
+  <div class="grid3">
+    <div class="card"><h4>Snowboarding first, both feet</h4><p>In snowboarding the key information is in the difference between two feet. We are one of the first teams to ship dual-foot sensors as a mass-market consumer product. The same hardware covers snowboarding and skiing.</p></div>
+    <div class="card"><h4>Built end to end</h4><p>Hardware, firmware, on-device SDK, cloud algorithms and AI, all in house. We iterate fast and tune the whole experience end to end.</p></div>
+    <div class="card"><h4>Backed by pros</h4><p>International examiners and instructors help shape our teaching system and calibrate our algorithms, so results match what an instructor's eye sees.</p></div>
+  </div>
+</div></section>
+
+<!-- 5 TEAM -->
+<section id="team" class="dark"><div class="wrap">
+  <div class="sno">05 · TEAM</div>
+  <h2>Team: riders × algorithm engineers × instructors</h2>
+  <p class="intro">The founding team comes from ByteDance, Tencent and DJI, covering growth and business, product and software, AI algorithms, and hardware. Everyone rides, and about 60% hold CASI / AASI / SBINZ / JSBA instructor certifications.</p>
+  <figure><img src="img/team.jpg" alt="Heygo core team" loading="lazy"></figure>
+  <div class="grid2">
+    <div class="card"><div class="k">FOUNDER &amp; CEO</div><h4>Edward Wu</h4><p>Former regional business lead and head of user growth for Lark (Feishu) at ByteDance. In 2019 he co-founded vika and served as CMO, building growth and marketing from zero. 8 years as a founder, 6 years of snowboarding, CASI certified.</p></div>
+    <div class="card"><div class="k">CO-FOUNDER · SOFTWARE &amp; PRODUCT</div><h4>Jason Bei</h4><p>Former senior product manager at Tencent and ByteDance; founding product manager of Lark Docs, and led content ecosystem and growth work for Douyin (TikTok China). AASI-certified snowboard instructor and head of the IK+ snowboard community.</p></div>
+    <div class="card"><div class="k">CO-FOUNDER · AI ALGORITHMS &amp; DATA SCIENCE</div><h4>CJ</h4><p>Previously worked on algorithms, data science and AI creation for ByteDance's Seedance, including data development for the Jimeng video generation model. Led a 30-person team at the RoboMaster robotics competition and won multiple national first prizes.</p></div>
+    <div class="card"><div class="k">CO-FOUNDER · HARDWARE</div><h4>Dylan Li</h4><p>VEX Robotics world champion at 17; joined DJI at 18. Founded Shenzhen University's first swarm robotics lab, holds 30+ patents, and has taken several top-tier hardware projects from zero to launch.</p></div>
+    <div class="card"><div class="k">CIO</div><h4>Justin</h4><p>Co-founder and CTO of a leading AI technology company, managing an R&amp;D team of more than 1,200 people; products he led have served more than 10 million users.</p></div>
+    <div class="card"><div class="k">CMO</div><h4>Cathy Zhang</h4><p>Former CMO of EcoFlow Europe and Realme Europe, leading teams to 700% sales growth. Ran million-dollar Kickstarter campaigns and a Makuake campaign of more than JPY 200 million.</p></div>
+    <div class="card"><div class="k">CBO</div><h4>Iris Yang</h4><p>Former product marketing director and channel sales director at EcoFlow, NIKE and Purcotton, leading brand businesses of more than RMB 1 billion.</p></div>
+    <div class="card"><div class="k">AI NATIVE</div><h4>Small team, big output</h4><p>AI is built into every part of our R&amp;D and operations. In a single quarter, the same small team took the hardware into mass production, launched the app in both the China and International regions, and opened sales across all channels.</p></div>
+  </div>
+  <h3>Heygo Pro Team: top 1% instructors and examiners worldwide</h3>
+  <p>Our teaching system and algorithm calibration are shaped by examiners and instructors from Canada, the US, Switzerland, New Zealand, Japan and China, covering CASI, AASI, SBINZ, NZSIA, Swiss Snowsports, JSBA, SAJ and other major teaching systems.</p>
+  <figure><img src="img/proteam.jpg" alt="Heygo Pro Team" loading="lazy"><figcaption>Heygo Pro Team: CASI Level 4 examiners, AASI examiner, SBINZ examiner, former New Zealand Paralympic snow sports coach and more</figcaption></figure>
+</div></section>
+
+<!-- 6 VOICE -->
+<section id="voice"><div class="wrap">
+  <div class="sno">06 · RIDER FEEDBACK</div>
+  <h2>What riders say</h2>
+  <p class="intro">We log and sort every quote from beta interviews, rider groups, instructors and creator trials: 160+ so far. The two things riders value most: <b style="color:var(--ink)">how much it measures</b>, and <b style="color:var(--ink)">how accurate it is</b>. Most early riders are in China, so many quotes below are translated from Chinese.</p>
+  <div class="quotes">
+    <div class="q hl"><p>"It is like having a coach in your pocket. Very easy to use too."</p><span>Dean Elis · rider, International edition</span></div>
+    <div class="q"><p>"It is very accurate. The app pinpointed exactly how I ride and built a profile."</p><span>Dean Elis · rider, International edition</span></div>
+    <div class="q"><p>"I could spend 300–400 on an app I can use every day vs 1,500 on one private lesson."</p><span>Dean Elis · rider, International edition</span></div>
+    <div class="q"><p>"I want something that can actually coach me while I'm skiing. Heygo gives me something to work on for the next run every time, and honestly, that's a feature I really need."</p><span>Icelyn · rider</span></div>
+    <div class="q"><p>"When I'm skiing, I don't always notice what I'm doing wrong. And realistically, most people don't have a coach with them all the time. Heygo points out the little things I can improve, which is honestly really helpful."</p><span>Summer · rider</span></div>
+    <div class="q hl"><p>"Friends are polite and instructors encourage you, but Heygo's data doesn't lie to me."</p><span>Beta rider <span class="cn">· translated from Chinese</span></span></div>
+    <div class="q"><p>"It caught it. My toeside and heelside turns aren't symmetric, and that's a problem I've always had… It told me to move my knees downhill first when entering the turn, and it detected that too."</p><span>Snowboard instructor, Zhongshan <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"I was pretty shocked. It said it detected chatter in my riding… probably because my legs were too straight. I didn't expect it to pick that up."</p><span>KKAKIN · instructor <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"The report isn't full of hard technical words. My students can all understand it."</p><span>KKAKIN · instructor <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"I sent your summary to my instructor. They said it was spot on, and it's exactly my problem right now."</p><span>Beta user <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"It measures edge angle really clearly… some of the data really surprised me, like being able to measure pressure. It could grow into a real riding buddy, maybe one that knows us better than an instructor."</p><span>Xiaobai · rider <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"Your AI is really well done. It's not wordy like a generic chatbot, and it's very precise."</p><span>wll · rider <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"The turn shape record helps me a lot. With the AI's tips, my turns keep getting rounder."</p><span>Zhang Shuaige · rider <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"I check it every time I take a break, then adjust on the next run the way it suggests. Much easier and more accurate than reviewing my own videos."</p><span>Li Zhiyun · rider <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"The change in edge angle is accurate. On this run I locked my ankles and my edge angle really was higher."</p><span>Zhang Qi · rider <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"I thought my weight was 60/40 front to back. It's actually 50/50… backed by data. Amazing."</p><span>Rider group chat <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"It told me not to release too fast on the edge change and not to rush the pressure… once I fixed it, it felt great right away, and my score went up too."</p><span>Rider group chat <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"Your writing is really good. I've never heard an instructor explain it like this."</p><span>Rider group chat <span class="cn">· translated</span></span></div>
+    <div class="q"><p>"It's really light. You basically don't feel it."</p><span>vivi · rider <span class="cn">· translated</span></span></div>
+  </div>
+  <h3>Real chats from our rider groups</h3>
+  <p class="note" style="margin-top:-4px">Original screenshots from rider and event group chats in China (in Chinese), with avatars and names hidden. English translations below each one.</p>
+  <div class="shots">
+    <figure><img src="img/u1.jpg" loading="lazy" alt=""><figcaption>"Friends are polite… but Heygo's data doesn't lie to me"</figcaption></figure>
+    <figure><img src="img/u4.jpg" loading="lazy" alt=""><figcaption>"I think this thing is really good" "It told me all my bad habits"</figcaption></figure>
+    <figure><img src="img/u3.jpg" loading="lazy" alt=""><figcaption>"Once I fixed it, it felt great right away, and my score went up"</figcaption></figure>
+    <figure><img src="img/u5.jpg" loading="lazy" alt=""><figcaption>"I've never heard an instructor explain it like this"</figcaption></figure>
+    <figure><img src="img/u8.jpg" loading="lazy" alt=""><figcaption>"This explanation is so detailed"</figcaption></figure>
+    <figure><img src="img/u7.jpg" loading="lazy" alt=""><figcaption>"It actually knew I was doing skidded short turns"</figcaption></figure>
+    <figure class="wide"><img src="img/u2.jpg" loading="lazy" alt=""><figcaption>"I thought my weight was 60/40 front to back. It's actually 50/50… backed by data. Amazing"</figcaption></figure>
+    <figure class="wide"><img src="img/u6.jpg" loading="lazy" alt=""><figcaption>"Heygo's sensors sit right on your body, so it knows right away where you're putting force wrong"</figcaption></figure>
+  </div>
+
+  <div class="card" style="margin-top:6px">
+    <div class="k">CO-CREATION</div><h4>Built in the open with instructors and riders</h4>
+    <p>From day one, Heygo has built the product together with instructors and riders. Co-creator riders work through algorithm logic and product metrics with us. One example is our study of medium-radius turn shapes: three instructors and our co-creator riders checked 511 real medium turns frame by frame, in two rounds, to define what a good round turn is and where the "Nike swoosh" turn shape comes from. The findings went straight into the product. See a <a href="https://heygoedge.github.io/r2f6c004383/#r2s1" target="_blank">sample rider turn-shape analysis</a> <span class="cn">(in Chinese)</span>.</p>
+  </div>
+</div></section>
+
+<!-- 7 CLUB -->
+<section id="club" class="dark"><div class="wrap">
+  <div class="sno">07 · CLUB PARTNERSHIP</div>
+  <h2>Ride with us: Official Heygo Training Partner</h2>
+  <p class="intro">Clubs, snow schools and coaching teams are Heygo's most important partners. We want Heygo to be your teaching tool and event engine: instructors see more, members train with clear goals, events get more exciting, and the club earns extra revenue.</p>
+
+  <h3>What your club gets</h3>
+  <div class="grid4">
+    <div class="card"><div class="k">COACH</div><h4>Better coaching</h4><p>Turn-level data and turn shapes let instructors "see" the edge angle, pressure and rhythm the eye can't. When students ride alone after class, the data keeps tracking them, so lesson results are measurable.</p></div>
+    <div class="card"><div class="k">MEMBER</div><h4>Member value</h4><p>Member perks, IQ leaderboards and challenges give members a goal every time they ride, and keep them coming back.</p></div>
+    <div class="card"><div class="k">EVENT</div><h4>Events &amp; content</h4><p>Joint clinics, demo days, score challenges and season-opening events; device sponsorship, co-branded materials and cross-promotion on social media.</p></div>
+    <div class="card"><div class="k">REVENUE</div><h4>Revenue</h4><p>Affiliate commission, consignment or wholesale for your shop, drop shipping and more. One price across all channels protects partner margins.</p></div>
+  </div>
+
+  <h3>Partnership menu</h3>
+  <div class="tbl"><table>
+    <tr><th>Format</th><th>How it works</th><th>Best for</th></tr>
+    <tr><td>Instructor trial + co-created content</td><td>Your instructors try Heygo first. If they like it, they make content together with students (instructor explains, students test, product in use) for Instagram, TikTok, YouTube and more, tagging each other as co-creators</td><td>All clubs and coaching teams; usually the first step</td></tr>
+    <tr><td>Joint clinics</td><td>Your instructors teach, every student wears Heygo. After the clinic, review each rider with turn shapes and IQ; before/after scores show the progress clearly</td><td>Carving and technique clubs with instructors and a student base</td></tr>
+    <tr><td>Demo days</td><td>Set up a try-it spot at the resort or in your shop. Members clip on, ride a run, read the report, and can buy on the spot</td><td>Clubs with a venue or a shop</td></tr>
+    <tr><td>IQ challenges</td><td>Leaderboards by riding style (carving / skidded turns). Compete for the highest Heygo IQ or the biggest improvement over a set period, with prizes and co-branded posters</td><td>Active, competitive communities</td></tr>
+    <tr><td>Season opener / trip sponsorship</td><td>For your season openers, ski trips and seasonal events, we provide devices and materials; you give the brand visibility</td><td>Clubs with regular events, university ski and snowboard clubs</td></tr>
+    <tr><td>Affiliate / consignment / wholesale</td><td>Sell Heygo through your shop, online store or instructor affiliate links. Earn commission or a margin as agreed; drop shipping available</td><td>Clubs and board shops with a store, online sales or a student base</td></tr>
+    <tr><td>Data partnership / competition analytics</td><td>Deeper data access to study patterns with high-level coaches; measured reference and data displays for training and competitions</td><td>Race teams, associations, event organizers</td></tr>
+  </table></div>
+  <p class="note">Perks, revenue share and device numbers are agreed case by case, based on club size and depth of partnership.</p>
+</div></section>
+
+<!-- 8 ECO -->
+<section id="eco"><div class="wrap">
+  <div class="sno">08 · CHANNELS &amp; ECOSYSTEM</div>
+  <h2>Channels &amp; ecosystem</h2>
+  <p class="intro">Direct online sales, plus a real presence on the mountain.</p>
+  <div class="grid3" style="margin-top:20px">
+    <div class="card"><div class="k">GLOBAL DTC</div><h4>Direct worldwide</h4><p>Our online store at heygo.ai ships to 38+ countries and regions, with payments, overseas warehousing and logistics in place. First orders came from the US, Japan, Canada, Singapore and other markets.</p></div>
+    <div class="card"><div class="k">CHINA ONLINE</div><h4>China online</h4><p>JD.com (including the JD crowdfunding launch), Tmall, a Xiaohongshu store, and Lengshan, a leading snow-sports specialist retailer in China.</p></div>
+    <div class="card"><div class="k">OFFLINE</div><h4>Offline &amp; ecosystem</h4><p>Clubs, resorts, board shops, instructors and associations, competitions, trade shows.</p></div>
+  </div>
+  <h3>What's next</h3>
+  <div class="grid3">
+    <div class="card"><div class="k">STAGE 1</div><h4>Your riding buddy</h4><p>Go as deep as possible on snowboarding first, then enter skiing with the same hardware (ski mode and a Japan edition of the app planned for early 2027).</p></div>
+    <div class="card"><div class="k">STAGE 2</div><h4>A sports intelligence device</h4><p>Grow from two nodes on the feet to multiple nodes on the whole body, covering more board sports and outdoor sports.</p></div>
+    <div class="card"><div class="k">STAGE 3</div><h4>A gateway to personal fitness and health</h4><p>Connect riding data with heart rate, sleep and recovery to give a training prescription: what to train today, and how much.</p></div>
+  </div>
+</div></section>
+
+<!-- 9 MEDIA -->
+<section id="media"><div class="wrap">
+  <div class="sno">09 · MEDIA &amp; RESOURCES</div>
+  <h2>In the media</h2>
+  <div class="links media">
+    <a href="https://mp.weixin.qq.com/s/Lodj-sAMmPbpVQeb-_0e0A" target="_blank"><i>36Kr</i><b>Product watch: ex-ByteDance, DJI and Tencent team targets AI for snowboarding, backed by Houxue Capital</b><span>Sep 2026 · in Chinese</span></a>
+    <a href="https://mp.weixin.qq.com/s/mjgDxucfKph7Vd9_VztgvQ" target="_blank"><i>AING</i><b>Ex-ByteDance and DJI founders want you to wear AI that teaches you to ride: a conversation with Heygo</b><span>Sep 2026 · in Chinese</span></a>
+    <div class="card"><div class="k">MORE</div><p>Also covered by iHeima, Sports Business, GeekPark, ChinaTravelNews and others. The JD.com crowdfunding launch was picked up by 20+ outlets including China Daily online, Tencent News, Sohu, NetEase, Phoenix and Bilibili.</p></div>
+  </div>
+
+  <h3>Website &amp; public resources</h3>
+  <div class="links">
+    <a href="https://heygo.ai" target="_blank"><i>Website</i><b>heygo.ai</b><span>Global website and online store</span></a>
+    <a href="https://www.youtube.com/watch?v=TUYTge7igXg" target="_blank"><i>Video</i><b>Brand film</b><span>Shot in New Zealand, July 2026</span></a>
+    <a href="https://heygoedge.github.io/r674670495e/?lang=en" target="_blank"><i>Try it</i><b>Interactive app demo</b><span>Production UI with demo data, fully clickable</span></a>
+    <a href="https://heygoedge.github.io/?lang=en" target="_blank"><i>Overview</i><b>Heygo product overview</b><span>Features and how it works</span></a>
+    <a href="https://heygoedge.github.io/r40f5abfd86/" target="_blank"><i>Manual</i><b>S1 product manual</b><span>Wearing, pairing and using Heygo</span></a>
+    <a href="https://heygoedge.github.io/how-it-works-v2/en/" target="_blank"><i>Deep dive</i><b>How Heygo reads a run</b><span>From sensor numbers to Heygo IQ, step by step</span></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>Want to build something with Heygo?</b></p>
+  <p>Partnerships: <a href="mailto:business@heygo.ai">business@heygo.ai</a>　·　Website: <a href="https://heygo.ai" target="_blank">heygo.ai</a></p>
+  <p style="margin-top:14px">Heygo, Inc.　·　Information as of November 2026. Product plans are subject to final release.</p>
+</div></footer>
+
+<script>
+const links=[...document.querySelectorAll('.nav a.l')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+addEventListener('scroll',()=>{let i=-1;secs.forEach((s,k)=>{if(s.getBoundingClientRect().top<120)i=k});links.forEach((a,k)=>a.classList.toggle('on',k===i))},{passive:true});
+</script>
+<div class="cp" id="cp"><div class="box"><h4 id="cpt">Open in your browser</h4><p>This page can't open the link directly. Copy it and paste it into your browser.</p><div class="u" id="cpu"></div><div class="row"><button id="cpx">Close</button><button class="p" id="cpc">Copy link</button></div></div></div>
+<script>
+(function(){
+const cp=document.getElementById('cp'),cpu=document.getElementById('cpu'),cpt=document.getElementById('cpt'),cpc=document.getElementById('cpc');
+let cur='';
+function copy(t,btn){const done=()=>{const o=btn.textContent;btn.textContent='Copied ✓';setTimeout(()=>btn.textContent=o,1600)};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,()=>fb(t,done))}else fb(t,done)}
+function fb(t,done){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');done()}catch(e){}a.remove()}
+function label(a){return (a.querySelector('b')||a).textContent.trim().replace(/\s+/g,' ')}
+document.addEventListener('click',function(e){
+  const a=e.target.closest('a[href^="http"]');if(!a)return;
+  e.preventDefault();cur=a.href;
+  let w=null;try{w=window.open(cur,'_blank');if(w)w.opener=null}catch(_){}
+  if(w)return;
+  cpt.textContent=label(a);cpu.textContent=cur;cp.classList.add('on');
+});
+document.getElementById('cpx').onclick=()=>cp.classList.remove('on');
+cpc.onclick=e=>copy(cur,e.target);
+cp.addEventListener('click',e=>{if(e.target===cp)cp.classList.remove('on')});
+})();
+</script>
+</body>
+</html>
